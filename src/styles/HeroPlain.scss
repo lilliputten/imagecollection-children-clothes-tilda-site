@@ -1,0 +1,71 @@
+@use '../variables' as *;
+
+/*! HeroPlain */
+
+.uc-HeroPlain {
+  // border: 1px solid red; // DEBUG
+  $treshold: $wideTreshold;
+  // Update height: Make the banner ratio fixed
+  .t-slds__container,
+  .t-slds__items-wrapper,
+  .t-cover,
+  .t-cover__carrier,
+  .t-cover__filter,
+  .t734__table,
+  .t-cell,
+  .t-cover__wrapper {
+    // border: 2px dashed blue; // DEBUG
+    &:not(.t-slds__items-wrapper) {
+      width: 100vw !important;
+    }
+    aspect-ratio: 21 / 9; // ultrawide 21:9 aspect ratio <= 1680 / 712
+    height: auto !important; // DEBUG
+    // height: 200px !important; // DEBUG
+    overflow: hidden;
+    display: block;
+  }
+  // Adjust positions
+  .t-cover__wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 2vw;
+    @media (width < $smallTreshold) {
+      padding-top: 4vw;
+    }
+  }
+  // Set font sizes
+  .t734__title {
+    font-size: 2.2vw;
+  }
+  .t734__descr {
+    margin-top: 2vw;
+    font-size: 1.5vw;
+  }
+  .t734__button {
+    margin-top: 2vw;
+    padding: 1vw 2vw;
+    &, & > * {
+      font-size: 1.3vw;
+    }
+  }
+  // Fixed layout
+  .t734__wrapper {
+    margin-left: 20px; // 2vw;
+  }
+  .t734__textwrapper {
+    // border: 1px solid green; // DEBUG
+    text-align: left;
+    width: 25vw; // 28em;
+    max-width: 100%;
+    @media (width >= calc($smallTreshold + 70px)) {
+      padding-left: 0px !important;
+    }
+  }
+  // Hide extra navigation on small screens
+  @media (width < calc($smallTreshold + 70px)) {
+    .t-slds__bullet_wrapper {
+      display: none;
+    }
+  }
+}

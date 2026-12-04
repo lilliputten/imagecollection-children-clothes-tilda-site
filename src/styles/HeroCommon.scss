@@ -1,0 +1,21 @@
+@use '../variables' as *;
+
+/*! HeroCommon */
+
+.uc-HeroNew,
+.uc-HeroPlain {
+  #allrecords & .t-slds__container {
+    border-radius: 0;
+  }
+  // Interactive navigation
+  .t-slds__bullet/*:not(.t-slds__bullet_active)*/,
+  .t-slds__arrow {
+    transition: all $transitionTimeMs;
+    @media #{$hoverMediaRules} {
+      opacity: $hoverOpacity;
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+}

@@ -1,6 +1,8 @@
 export function initNavHeaderNew() {
   const navHeaderNode = document.querySelector('.uc-NavHeaderNew') as HTMLDivElement | undefined;
-  const heroNode = document.querySelector('.uc-HeroNew, .uc-Hero') as HTMLDivElement | undefined;
+  const heroNode = document.querySelector('.uc-HeroPlain, .uc-HeroNew, .uc-Hero') as
+    | HTMLDivElement
+    | undefined;
 
   if (!navHeaderNode) {
     // eslint-disable-next-line no-console

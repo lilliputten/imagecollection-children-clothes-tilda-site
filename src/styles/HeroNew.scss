@@ -3,21 +3,6 @@
 /*! HeroNew */
 
 .uc-HeroNew {
-  // border: 1px solid red; // DEBUG
-  #allrecords & .t-slds__container {
-    border-radius: 0;
-  }
-  // Interactive navigation
-  .t-slds__bullet/*:not(.t-slds__bullet_active)*/,
-  .t-slds__arrow {
-    transition: all $transitionTimeMs;
-    @media #{$hoverMediaRules} {
-      opacity: $hoverOpacity;
-      &:hover {
-        opacity: 1;
-      }
-    }
-  }
   // Adjust content...
   $treshold: $wideTreshold;
   // Narrow screens: vertical layout

@@ -5,5 +5,5 @@
 
 # imagecollection-children-clothes-tilda-site
 
-- Version: 0.0.7
-- Last changes timestamp: 2026.06.22 15:16:17 +0300
+- Version: 0.0.8
+- Last changes timestamp: 2026.11.12 13:23:17 +0300

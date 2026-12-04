@@ -28,14 +28,14 @@
     // Adjust background carrier (upscale move top)
     .t-cover__carrier {
       background-position: 50% 100%;
-      background-size: auto 120%;
+      // background-size: auto 120%;
     }
   }
   // Wide screens: horizontal layout
   @media (width >= $treshold) {
-    .t-cover__wrapper {
-      // border: 1px solid red; // DEBUG
-    }
+    // .t-cover__wrapper {
+    //   // border: 1px solid red; // DEBUG
+    // }
     .t734__wrapper {
       margin-left: 20px;
     }
@@ -47,7 +47,7 @@
     // Adjust background carrier (upscale and move right, to make a space for the text at left)
     .t-cover__carrier {
       background-position: 0% 50%;
-      background-size: 125%;
+      // background-size: 125%;
     }
   }
   // // UNUSED (?): Adjust banner size...

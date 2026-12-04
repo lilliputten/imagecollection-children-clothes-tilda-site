@@ -4,6 +4,8 @@ const catalogTitlesByPaths = {
   '/catalog/prints': 'Одежда с принтами',
   '/catalog/accessories': 'Аксессуары',
   '/catalog/new': 'Новинки',
+  '/catalog/hats': 'Головные уборы',
+  '/catalog/socks': 'Носки',
 };
 
 export function initStoreBreadcrumbs() {
